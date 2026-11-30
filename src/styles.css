@@ -11,6 +11,12 @@ nav .links a { color: #14203A; text-decoration: none; margin-left: 28px; font-we
 .hero p { font-size: 18px; max-width: 540px; margin: 0 auto 28px; color: #3a3320; }
 .btn { display: inline-block; background: transparent; color: #14203A; border: 2px solid #14203A;
        font-weight: 700; font-size: 16px; padding: 12px 26px; border-radius: 10px; text-decoration: none; }
+.btn--cta {
+  background: #F0C808;
+  color: #FFFFFF;   /* white on amber — high-contrast brand look */
+  font-weight: 700;
+  padding: 14px 28px;
+}
 .features { display: flex; gap: 24px; max-width: 1000px; margin: 72px auto; padding: 0 24px; }
 .card { flex: 1; border: 1px solid #ececef; border-radius: 14px; padding: 28px; }
 .card .ic { width: 40px; height: 40px; border-radius: 10px; background: #F0C808; margin-bottom: 14px; }
