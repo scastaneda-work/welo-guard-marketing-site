@@ -1,0 +1,23 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #14203A; background: #fff; }
+nav { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 40px; background: #fff; border-bottom: 1px solid #ececef; }
+nav .brand { font-weight: 800; font-size: 20px; letter-spacing: -.02em; }
+nav .brand span { color: #F0C808; }
+nav .links a { color: #14203A; text-decoration: none; margin-left: 28px; font-weight: 600; font-size: 15px; }
+.hero { background: #F0C808; padding: 72px 24px; text-align: center; }
+.hero h1 { font-size: 40px; line-height: 1.1; letter-spacing: -.02em; max-width: 680px; margin: 0 auto 16px; }
+.hero p { font-size: 18px; max-width: 540px; margin: 0 auto 28px; color: #3a3320; }
+.btn { display: inline-block; background: transparent; color: #14203A; border: 2px solid #14203A;
+       font-weight: 700; font-size: 16px; padding: 12px 26px; border-radius: 10px; text-decoration: none; }
+.features { display: flex; gap: 24px; max-width: 1000px; margin: 72px auto; padding: 0 24px; }
+.card { flex: 1; border: 1px solid #ececef; border-radius: 14px; padding: 28px; }
+.card .ic { width: 40px; height: 40px; border-radius: 10px; background: #F0C808; margin-bottom: 14px; }
+.card h3 { font-size: 18px; margin-bottom: 8px; }
+.card p { font-size: 15px; color: #5b6172; }
+.quote { max-width: 720px; margin: 0 auto 80px; padding: 0 24px; text-align: center; }
+.quote blockquote { font-size: 22px; line-height: 1.4; letter-spacing: -.01em; }
+.quote cite { display: block; margin-top: 16px; font-size: 14px; color: #5b6172; font-style: normal; }
+footer { border-top: 1px solid #ececef; padding: 32px 40px; font-size: 13px; color: #5b6172;
+         display: flex; justify-content: space-between; }
